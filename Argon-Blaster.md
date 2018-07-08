@@ -30,7 +30,7 @@ A mid range weapon that fires three bolts of argon with some light spread.
 - [ ] Friendly Fire
 
 ## Strategy
-Very effective in most zones, but it suffers from merely *decent* range and fairly mediocre damage against bosses. You might want to obtain a longer range secondary weapon with decent anti-boss capabilities such as the Rocket Pod or the Ballistic Missile. Benefits fairly little from damage upgrades against mobs, but one damage upgrade brings it to around average DPS vs bosses.
+While it is very effective against mobs and missiles, it suffers from merely *decent* range and fairly mediocre damage against bosses. You might want to obtain a longer range secondary weapon with decent anti-boss capabilities such as the Rocket Pod or the Ballistic Missile. Benefits fairly little from damage upgrades against mobs, but one damage upgrade brings it to around average DPS vs bosses.
 
 ## Changes From Vanilla
 Damage per shot was increased from 20 to 24 so that it has some benefit over the Ion and Proton repeaters. Range and speed increased from 860 to 900 and .11 to .12 respectively so that it would be more differentiated from the SMG.
