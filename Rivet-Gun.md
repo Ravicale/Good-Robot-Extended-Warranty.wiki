@@ -30,7 +30,7 @@ An early game sniper type weapon. Shoots long range, piercing bolts at a slow-bu
 - [ ] Friendly Fire
 
 ## Strategy
-Can one-shot multiple weaker enemies in a single shot during early levels, but works well with most any upgrade setup. Its low rate of fire and overall dps mean that it has trouble against missiles and bosses, so it is best paired with a weapon that can make up for its faults such as the Rocket Pod or Crystal Cannon.
+Can one-shot multiple weaker enemies in a single shot during early levels. Its low rate of fire and overall dps mean that it has trouble against missiles and bosses, so it is best paired with a weapon that can make up for its faults such as the Rocket Pod or Crystal Cannon.
 
 ## Changes From Vanilla
 Its lifespan was reduced from 4 seconds to 1.666 seconds as part of an effort to normalize weapon ranges.
