@@ -30,7 +30,7 @@ Fires reasonably strong, perfectly accurate projectiles in a straight line. The 
 - [ ] Friendly Fire
 
 ## Strategy
-A quirk free tier one weapon that is effective against most early game content, though it definitely works best at long range. Works well with pretty much any upgrades, depending on your preferences.
+A quirk free, tier one weapon that is effective against most early game content, just don't expect it to excel in any particular area. Works well with pretty much any secondary weapons or upgrades.
 
 ## Changes From Vanilla
 Its lifespan was reduced from 4 seconds to 1.666 seconds as part of an effort to normalize weapon ranges.
