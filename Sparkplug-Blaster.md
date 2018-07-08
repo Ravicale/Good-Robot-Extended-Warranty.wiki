@@ -4,6 +4,8 @@ The Sparkplug Blaster fires *incredibly* weak bolts with pinpoint accuracy.
 ## Stats
 **Tier:** Starting Weapon
 
+**Slot:** Primary
+
 **Damage:** 40
 
 **Volley:** 1
