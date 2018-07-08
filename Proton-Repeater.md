@@ -22,8 +22,6 @@ Fires reasonably accurate, bouncing projectiles. Decent-all-round early game wea
 
 **Speed:** .22 (accelerates in .1 seconds)
 
-
-**Price:** N/A
 - [ ] Homing
 - [ ] Piercing
 - [ ] Explosive
