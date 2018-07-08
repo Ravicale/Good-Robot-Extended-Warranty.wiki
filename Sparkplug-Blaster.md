@@ -22,8 +22,6 @@ The Sparkplug Blaster fires *incredibly* weak bolts with pinpoint accuracy.
 
 **Speed:** .18
 
-
-**Price:** N/A
 - [ ] Homing
 - [ ] Piercing
 - [ ] Explosive
