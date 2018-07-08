@@ -12,6 +12,8 @@ The Sparkplug Blaster fires *incredibly* weak bolts with pinpoint accuracy.
 
 **RefireRate:** 14
 
+**Warmup:** 0s
+
 **Scatter:** 0.0
 
 **Recoil:** 0.17
