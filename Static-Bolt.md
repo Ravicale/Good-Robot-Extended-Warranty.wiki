@@ -22,8 +22,6 @@ Fires a slow moving ball of plasma that creates a tiny, and generally pitiful, e
 
 **Speed:** .09
 
-
-**Price:** N/A
 - [ ] Homing
 - [ ] Piercing
 - [x] Explosive - .28 radius
